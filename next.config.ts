@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Hosted as static files on Cloudflare (wrangler.jsonc)
+  output: "export",
 };
 
 export default nextConfig;

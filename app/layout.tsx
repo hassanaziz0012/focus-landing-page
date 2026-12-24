@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "Google Tasks sync",
   ],
   authors: [{ name: "Hassan Aziz", url: "https://www.hassandev.me" }],
+  alternates: { canonical: "https://focus.hassandev.me/" },
   openGraph: {
     title: "Focus Tasks — The attention-span cure your brain needs",
     description:
